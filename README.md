@@ -50,13 +50,16 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
-<img width="1374" height="988" alt="image" src="https://github.com/user-attachments/assets/708228fa-232d-458b-afd0-825dfca8f365" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/a8b1117b-088a-4ee2-87cc-d157c8acc44b" />
 
 # CALCULATION 
-<img width="1600" height="905" alt="image" src="https://github.com/user-attachments/assets/e9209c80-8467-4407-a70c-ef8a9b5f78a6" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/76420590-688e-40c7-8af3-bf541669bde0" />
 
 # MODEL GRAPH 
-<img width="1347" height="1600" alt="image" src="https://github.com/user-attachments/assets/0989531d-e44c-4850-a39f-1486df4322f3" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c9c9da56-9d51-4a7c-9777-25f1ec44bbd0" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d7eabf5b-7e4a-43cd-865b-fbd61b17f935" />
+
 
 # RESULT
-<img width="1599" height="924" alt="image" src="https://github.com/user-attachments/assets/b5d7fc1e-b364-42a3-946b-45a8464687d5" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/91df70f2-7489-48a4-a223-1054babdd9ef" />
+
